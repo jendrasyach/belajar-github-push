@@ -1,5 +1,5 @@
 <?php
 
- echo "ini fitur keranjang";
+ echo "ini fitur keranjang v.2";
 
 ?>
